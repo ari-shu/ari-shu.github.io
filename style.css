@@ -574,3 +574,10 @@ a:focus-visible {
         gap: 1.5rem;
     }
 }
+
+.habits-welcome {
+    margin-top: 1.5rem;
+    color: #1a1a1a;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+}
