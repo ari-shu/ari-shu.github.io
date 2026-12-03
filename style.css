@@ -1,9 +1,13 @@
 /* Plain and hand-made, on purpose. */
+html {
+    background: #eef7f6;
+}
+
 body {
-    max-width: 760px;
-    margin: 24px auto;
-    padding: 0 16px;
-    background: #ffffff;
+    max-width: 780px;
+    margin: 40px auto;
+    padding: 0 96px;
+    background: transparent;
     color: #000000;
     font-family: "Times New Roman", Times, serif;
     font-size: 17px;
@@ -41,4 +45,34 @@ td.quote blockquote { margin: 0 0 8px; }
     table.map, table.map tbody, table.map tr, table.map td { display: block; }
     td.map-cell { padding: 0 0 14px; }
     .map-link { width: 100%; }
+}
+
+/* Embroidered borders down both sides */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: 44px;
+    background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2244%22%20height%3D%2244%22%20viewBox%3D%220%200%2044%2044%22%3E%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a9b6b8%22%20stroke-width%3D%221.2%22%20stroke-linecap%3D%22round%22%20opacity%3D%220.75%22%3E%20%3Cpath%20d%3D%22M6%200v44M38%200v44%22%20stroke-dasharray%3D%223%203%22/%3E%20%3Cpath%20d%3D%22M22%206l9%209-9%209-9-9z%22/%3E%20%3Cpath%20d%3D%22M22%2011l4%204-4%204-4-4z%22%20stroke-width%3D%221%22/%3E%20%3Cpath%20d%3D%22M22%2024v8M18%2034l4-2%204%202M22%2032v6%22%20stroke-width%3D%221%22/%3E%20%3Ccircle%20cx%3D%2222%22%20cy%3D%2240%22%20r%3D%221.3%22%20fill%3D%22%23a9b6b8%22%20stroke%3D%22none%22/%3E%20%3Cpath%20d%3D%22M11%2015h-3M33%2015h3%22%20stroke-dasharray%3D%221.5%201.5%22/%3E%20%3C/g%3E%3C/svg%3E");
+    background-repeat: repeat-y;
+    opacity: 0.8;
+    pointer-events: none;
+}
+body::before { left: 14px; }
+body::after { right: 14px; }
+
+table.talks { border-collapse: collapse; }
+table.talks td { vertical-align: top; width: 33%; padding: 0 14px 18px 0; font-size: 15px; }
+table.talks img { display: block; width: 200px; max-width: 100%; height: 140px; object-fit: cover; border: 1px solid #999; margin-bottom: 4px; }
+
+@media (max-width: 720px) {
+    body { padding: 0 40px; margin: 24px auto; }
+    body::before, body::after { width: 22px; background-size: 22px 22px; }
+    body::before { left: 6px; }
+    body::after { right: 6px; }
+    table.talks, table.talks tbody { display: block; }
+    table.talks tr { display: contents; }
+    table.talks td { display: inline-block; width: 46%; padding-right: 3%; }
 }
