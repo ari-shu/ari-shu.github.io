@@ -75,9 +75,9 @@ pre.d-foot {
     pre.d-foot { font-size: 5px; }
 }
 
-/* Ariella's line-drawn butterfly beside the name */
+/* Ariella's ASCII butterfly beside the name */
 table.top { width: 100%; }
 td.photo { width: 1%; }
-td.fly { width: 200px; vertical-align: middle !important; text-align: right; padding-right: 0 !important; }
-td.fly img { display: inline-block; width: 200px; height: auto; }
+td.fly { width: 1%; vertical-align: middle !important; text-align: right; padding-right: 0 !important; }
+pre.d-head { font-size: 7px; color: #000; opacity: 1; display: inline-block; text-align: left; }
 @media (max-width: 720px) { td.fly { display: none; } }
