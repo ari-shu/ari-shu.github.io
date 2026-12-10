@@ -75,9 +75,10 @@ pre.d-foot {
     pre.d-foot { font-size: 5px; }
 }
 
-/* Ariella's ASCII butterfly beside the name */
-table.top { width: 100%; }
-td.photo { width: 1%; }
-td.fly { width: 1%; vertical-align: middle !important; text-align: right; padding-right: 0 !important; }
-pre.d-head { font-size: 7px; color: #000; opacity: 1; display: inline-block; text-align: left; }
-@media (max-width: 720px) { td.fly { display: none; } }
+/* Ariella's ASCII butterfly, small, sitting on the right end of the rule */
+.rule-fly { position: relative; height: 0; }
+pre.d-head {
+    position: absolute; right: 0; bottom: -16px;
+    font-size: 7px; color: #000; opacity: 1;
+    transform: scale(0.3); transform-origin: right bottom;
+}
