@@ -54,3 +54,29 @@ table.talks img { display: block; width: 200px; max-width: 100%; height: 140px; 
     table.talks tr { display: contents; }
     table.talks td { display: inline-block; width: 46%; padding-right: 3%; }
 }
+
+/* Faint ASCII butterflies and swans in the margins */
+body { position: relative; }
+pre.deco {
+    position: absolute;
+    margin: 0;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 11px;
+    line-height: 1.15;
+    color: #8f9aa3;
+    opacity: 0.45;
+    pointer-events: none;
+    user-select: none;
+}
+pre.d-l { left: -210px; }
+pre.d-r { right: -200px; }
+pre.d1 { top: 30px; }
+pre.d2 { top: 260px; }
+pre.d4 { margin-top: 10px; }
+pre.d3, pre.d5 { margin-top: 30px; }
+pre.d-foot { position: static; display: block; text-align: center; margin: 4px auto 20px; width: max-content; }
+
+/* No room in the margins on smaller screens: keep only the one by the footer */
+@media (max-width: 1260px) {
+    pre.d-l, pre.d-r { display: none; }
+}
