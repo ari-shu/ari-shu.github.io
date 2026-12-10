@@ -54,23 +54,3 @@ table.talks img { display: block; width: 200px; max-width: 100%; height: 140px; 
     table.talks tr { display: contents; }
     table.talks td { display: inline-block; width: 46%; padding-right: 3%; }
 }
-
-/* Ariella's ASCII butterfly, faint */
-body { position: relative; }
-pre.deco {
-    margin: 0;
-    font-family: "Courier New", Courier, monospace;
-    line-height: 1.1;
-    color: #8f9aa3;
-    opacity: 0.4;
-    pointer-events: none;
-    user-select: none;
-}
-pre.d-foot {
-    font-size: 7px;
-    width: max-content;
-    margin: 6px auto 28px;
-}
-@media (max-width: 640px) {
-    pre.d-foot { font-size: 5px; }
-}
