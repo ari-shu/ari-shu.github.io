@@ -74,14 +74,3 @@ pre.d-foot {
 @media (max-width: 640px) {
     pre.d-foot { font-size: 5px; }
 }
-
-/* Ariella's ASCII butterfly, level with the menu, at the right */
-.navrow { position: relative; }
-pre.d-head {
-    position: absolute; right: 0; top: 50%;
-    font-size: 7px; font-weight: bold; color: #000; opacity: 1;
-    text-shadow: 0.6px 0 0 #000, 0 0.6px 0 #000;
-    transform: translateY(-50%) scale(0.42); transform-origin: right center;
-}
-.navrow p.nav { margin-bottom: 30px; }
-@media (max-width: 640px) { pre.d-head { transform: translateY(-50%) scale(0.28); } }
