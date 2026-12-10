@@ -66,20 +66,18 @@ pre.deco {
     pointer-events: none;
     user-select: none;
 }
-pre.d-side {
-    position: absolute;
-    top: 40px;
-    right: -330px;
-    font-size: 8px;
-}
 pre.d-foot {
     font-size: 7px;
     width: max-content;
     margin: 6px auto 28px;
 }
-@media (max-width: 1400px) {
-    pre.d-side { display: none; }
-}
 @media (max-width: 640px) {
     pre.d-foot { font-size: 5px; }
 }
+
+/* Ariella's line-drawn butterfly beside the name */
+table.top { width: 100%; }
+td.photo { width: 1%; }
+td.fly { width: 200px; vertical-align: middle !important; text-align: right; padding-right: 0 !important; }
+td.fly img { display: inline-block; width: 200px; height: auto; }
+@media (max-width: 720px) { td.fly { display: none; } }
