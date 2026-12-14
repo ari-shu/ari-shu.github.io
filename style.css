@@ -274,74 +274,28 @@ body {
     text-decoration-color: #4f4f4f;
 }
 
-.speaking-gallery {
+/* Talks: uniform thumbnails, three to a row */
+.talks-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 300px));
-    align-items: start;
-    justify-content: space-between;
-    column-gap: 1.625rem;
-    max-width: 952px;
-    margin: 0 auto;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem 1.5rem;
 }
 
-.speaking-column {
-    display: flex;
-    flex-direction: column;
-    gap: 2rem;
-}
-
-.speaking-item {
-    max-width: 390px;
+.talk {
     margin: 0;
 }
 
-@media (min-width: 769px) {
-    .speaking-column:nth-child(1) {
-        margin-top: 0.35rem;
-    }
-
-    .speaking-column:nth-child(2) {
-        align-items: center;
-    }
-
-    .speaking-column:nth-child(3) {
-        align-items: flex-end;
-        margin-top: 1rem;
-    }
-
-    .talk-elab,
-    .talk-ellis {
-        width: min(100%, 300px);
-    }
-
-    .talk-union {
-        width: min(100%, 225px);
-    }
-
-    .talk-india {
-        width: min(100%, 220px);
-        max-width: 220px;
-        margin-left: 1.25rem;
-    }
-
-    .talk-madfest {
-        width: min(100%, 292px);
-    }
-
-    .talk-fox {
-        width: min(100%, 284px);
-    }
-}
-
-.speaking-item img {
+.talk img {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 0;
+    aspect-ratio: 10 / 7;
+    object-fit: cover;
+    border: 1px solid #999;
 }
 
-.speaking-item figcaption {
-    margin: 0.55rem 0.05rem 0;
+.talk figcaption {
+    margin-top: 0.55rem;
     color: #333;
     font-size: 0.88rem;
     line-height: 1.45;
@@ -351,6 +305,13 @@ body {
     display: block;
     margin-top: 0.1rem;
     color: #777;
+}
+
+@media (max-width: 768px) {
+    .talks-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.5rem 1rem;
+    }
 }
 
 /* Links */
@@ -429,33 +390,6 @@ a:focus-visible {
 
     .blog-entry {
         white-space: normal;
-    }
-
-    .speaking-gallery {
-        display: flex;
-        flex-direction: column;
-        row-gap: 2rem;
-    }
-
-    .speaking-column {
-        display: contents;
-    }
-
-    .talk-elab { order: 1; }
-    .talk-union { order: 2; }
-    .talk-madfest { order: 3; }
-    .talk-ellis { order: 4; }
-    .talk-india { order: 5; }
-    .talk-fox { order: 6; }
-
-    .talk-union,
-    .talk-india {
-        width: min(82%, 320px);
-        align-self: center;
-    }
-
-    .talk-india {
-        margin-left: 0;
     }
 
     .future-section {
