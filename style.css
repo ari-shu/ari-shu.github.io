@@ -88,3 +88,7 @@ button { font: inherit; color: inherit; background-color: transparent; }
   .site .map-link { width: 100%; }
   .site .d-foot { font-size: 4px; }
 }
+
+/* Little object icons beside the library, records, and chess links. */
+.site a.curio img { display: inline-block; height: 24px; width: auto; vertical-align: -6px; margin-left: 4px; transition: transform .15s ease; }
+.site a.curio:hover img { transform: translateY(-2px) rotate(-4deg); }
