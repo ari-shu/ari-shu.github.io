@@ -36,6 +36,9 @@ td.photo img { display: block; height: auto; border: 1px solid #999; }
 .nav { margin: 14px 0 0; }
 
 ul.pubs li { margin-bottom: 12px; }
+table.updates { border-collapse: collapse; margin: 0 0 8px; }
+table.updates td { vertical-align: top; padding: 0 0 10px; }
+table.updates td.when { white-space: nowrap; padding-right: 22px; color: #6c757d; font-variant-numeric: tabular-nums; }
 /* Paper titles in Georgia, not bold, like Chris's titles */
 ul.pubs b { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 17px; color: #1a1a1a; }
 ul.pubs a b { color: inherit; }
