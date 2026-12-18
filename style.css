@@ -1,92 +1,90 @@
-/* Plain and hand-made, on purpose. */
-body {
-    max-width: 780px;
-    margin: 40px auto;
-    padding: 0 48px;
-    background: #ffffff;
-    color: #2c3e50;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    font-size: 16px;
-    line-height: 1.7;
+/* Ariella Shulman's site. Design carried over from the Lovable version (18 December 2026). */
+
+/* A small reset matching what the Lovable build applied underneath these styles. */
+*, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; border: 0 solid; }
+html { -webkit-text-size-adjust: 100%; }
+body { background-color: oklch(0.985 0.002 250); color: oklch(0.22 0.018 250); }
+h1, h2, h3 { font-size: inherit; font-weight: inherit; }
+img, svg, iframe { display: block; vertical-align: middle; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; text-indent: 0; }
+hr { height: 0; color: inherit; border-top-width: 1px; }
+small { font-size: 80%; }
+b, strong { font-weight: bolder; }
+button { font: inherit; color: inherit; background-color: transparent; }
+[hidden] { display: none !important; }
+
+/* Ported site styles: plain, archival, and hand-made, on purpose. */
+.site { max-width: 780px; margin: 44px auto; padding: 0 48px; background: transparent; color: #262c34; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 16px; line-height: 1.72; position: relative; }
+.site a:link, .site a:visited { color: #002147; text-decoration: underline; text-decoration-color: rgba(0,33,71,.32); text-underline-offset: 3px; text-decoration-thickness: 1px; transition: color .15s ease, text-decoration-color .15s ease; }
+.site a:hover { color: #1b4d82; text-decoration-color: #1b4d82; }
+.site h1, .site h2, .site h3 { font-family: "Newsreader", Georgia, "Times New Roman", serif; font-weight: 400; color: #17191c; }
+.site h1 { font-size: 36px; letter-spacing: -.01em; line-height: 1.15; margin: 0 0 10px; }
+.site h2 { font-size: 28px; letter-spacing: -.01em; margin: 26px 0 14px; }
+.site h3 { font-size: 20px; margin: 20px 0 10px; color: #2c3138; }
+.site p { margin: 0 0 16px; }
+.site ul { list-style: disc; padding-left: 36px; margin: 0 0 18px; }
+.site li { margin-bottom: 6px; }
+.site blockquote { font-family: "Newsreader", Georgia, serif; font-size: 17px; line-height: 1.6; margin: 0 28px 10px; color: #2b3036; }
+.site u { text-decoration: underline; text-underline-offset: 2px; }
+.site hr { border: 0; border-top: 1px solid #d4cdc0; margin: 26px 0; }
+.site table.top td { vertical-align: top; padding-right: 22px; }
+.site table.top p { margin: 0 0 10px; }
+.site td.photo img { display: block; height: auto; border: 1px solid #c5bdb0; padding: 3px; background: #fffdf9; width: 150px; max-width: none; }
+.site .sidenav { display: none; }
+@media (min-width: 1060px) {
+  .site .sidenav { display: block; position: fixed; top: 50%; left: calc(50% - 342px - 170px); width: 130px; transform: translateY(-50%); font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 12px; line-height: 1.3; transition: opacity .35s ease; }
+  .site .sidenav[data-state="resting"] { opacity: .35; }
+  .site .sidenav[data-state="shown"], .site .sidenav[data-state="resting"]:hover, .site .sidenav:focus-within { opacity: 1; pointer-events: auto; }
+  .site .sidenav ul { list-style: none; margin: 0; padding: 0; }
+  .site .sidenav li { margin: 0; padding: 0; }
+  .site .sidenav a { display: block; padding: 5px 0 5px 10px; border-left: 1px solid #d4cdc0; color: #6c727a; text-decoration: none; transition: color .15s ease, border-color .15s ease; }
+  .site .sidenav a:hover { color: #002147; text-decoration: none; }
+  .site .sidenav a.current { color: #17191c; border-left-color: #17191c; }
 }
-
-a:link, a:visited {
-    color: #002147;
-    text-decoration-color: rgba(0, 33, 71, 0.3);
-    text-underline-offset: 2px;
-}
-a:hover { color: #1a4a7a; text-decoration-color: #1a4a7a; }
-
-h1, h2, h3 {
-    font-family: Georgia, "Times New Roman", serif;
-    font-weight: 400;
-    color: #1a1a1a;
-}
-
-h1 { font-size: 34px; letter-spacing: 0.5px; line-height: 1.2; margin: 0 0 10px; }
-h2 { font-size: 28px; margin: 22px 0 12px; }
-h3 { font-size: 20px; margin: 18px 0 8px; }
-
-hr { border: 0; border-top: 1px solid #999; margin: 20px 0; }
-
-table.top td { vertical-align: top; padding-right: 18px; }
-table.top p { margin: 0 0 10px; }
-td.photo img { display: block; height: auto; border: 1px solid #999; }
-
-.nav { margin: 14px 0 0; }
-
-ul.pubs li { margin-bottom: 12px; }
-table.updates { border-collapse: collapse; margin: 0 0 8px; }
-table.updates td { vertical-align: top; padding: 0 0 10px; }
-table.updates td.when { white-space: nowrap; padding-right: 22px; color: #6c757d; font-variant-numeric: tabular-nums; }
-/* Paper titles in Georgia, not bold, like Chris's titles */
-ul.pubs b { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 17px; color: #1a1a1a; }
-ul.pubs a b { color: inherit; }
-
-table.map { border-collapse: collapse; }
-table.map td { vertical-align: top; }
-td.map-cell { padding-right: 20px; }
-.map-link { display: block; position: relative; width: 420px; max-width: 100%; height: 280px; border: 1px solid #999; }
-.map-link iframe { width: 100%; height: 100%; border: 0; pointer-events: none; display: block; }
-td.quote blockquote { margin: 0 0 8px; }
-
-.foot { font-size: 14px; color: #6c757d; }
-
-@media (max-width: 640px) {
-    table.top td.photo img { width: 100px; }
-    table.map, table.map tbody, table.map tr, table.map td { display: block; }
-    td.map-cell { padding: 0 0 14px; }
-    .map-link { width: 100%; }
-}
-
-
-table.talks { border-collapse: collapse; }
-table.talks td { vertical-align: top; width: 33%; padding: 0 14px 18px 0; font-size: 15px; }
-table.talks img { display: block; width: 200px; max-width: 100%; height: 140px; object-fit: cover; border: 1px solid #999; margin-bottom: 4px; }
-
+.site h2[id] { scroll-margin-top: 24px; }
+.site ul.pubs li { margin-bottom: 14px; }
+.site ul.pubs b { font-family: "Newsreader", Georgia, "Times New Roman", serif; font-weight: 500; font-size: 17.5px; color: #17191c; }
+.site ul.pubs a b { color: inherit; }
+.site table.updates { border-collapse: collapse; width: 100%; margin: 0 0 18px; }
+.site table.updates td { vertical-align: top; padding: 0 0 12px; }
+.site table.updates td.when { width: 86px; padding: 3px 18px 12px 0; white-space: nowrap; font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 12px; color: #6a7078; }
+.site table.map { border-collapse: collapse; }
+.site table.map td { vertical-align: top; }
+.site td.map-cell { padding-right: 24px; }
+.site .map-link { display: block; position: relative; width: 420px; max-width: 100%; height: 280px; border: 1px solid #c5bdb0; padding: 3px; background: #fffdf9; transition: border-color .15s ease; }
+.site .map-link:hover { border-color: #002147; }
+.site .map-link iframe { width: 100%; height: 100%; border: 0; pointer-events: none; display: block; }
+.site .foot { font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 12.5px; color: #6c727a; }
+.site table.talks { border-collapse: collapse; }
+.site table.talks td { vertical-align: top; width: 33%; padding: 0 16px 20px 0; font-size: 14.5px; line-height: 1.5; }
+.site table.talks small { font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 12px; color: #6a7078; }
+.site table.talks img { display: block; width: 200px; max-width: 100%; height: 140px; object-fit: cover; border: 1px solid #c5bdb0; padding: 2px; background: #fffdf9; margin-bottom: 6px; transition: border-color .15s ease, transform .15s ease; }
+.site table.talks a:hover img { border-color: #002147; transform: translateY(-1px); }
+.site .butterfly-wrap { text-align: center; margin: 10px 0 28px; }
+.site .butterfly-btn { background: none; border: 0; padding: 6px 10px; cursor: pointer; display: inline-block; transition: opacity .2s ease, transform .2s ease; }
+.site .butterfly-btn:hover { transform: translateY(-1px); }
+.site .butterfly-btn:hover .deco { color: #525d68; opacity: .95; }
+.site .deco { display: block; white-space: pre; margin: 0; font-family: "Courier New", Courier, monospace; line-height: 1.1; color: #848e97; opacity: .78; user-select: none; text-align: left; }
+.site .d-foot { font-size: 5px; width: max-content; margin: 0 auto; }
+.site .kismet-note { max-width: 440px; margin: 8px auto 0; padding: 8px 12px; font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 12px; line-height: 1.55; color: #4a5159; border: 1px dashed #c5bdb0; background: #fffdf8; }
+.site p.elsewhere { display: flex; align-items: center; gap: 15px; margin: 0 0 14px; }
+.site p.elsewhere a.elsewhere-icon { position: relative; display: inline-flex; color: #5a616a; text-decoration: none; transition: color .15s ease; }
+.site p.elsewhere a.elsewhere-icon:hover, .site p.elsewhere a.elsewhere-icon:focus-visible { color: #002147; text-decoration: none; }
+.site p.elsewhere a.elsewhere-icon::after { content: attr(data-label); position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 10.5px; letter-spacing: .04em; color: #6c727a; opacity: 0; pointer-events: none; transition: opacity .15s ease; white-space: nowrap; }
+.site p.elsewhere a.elsewhere-icon:hover::after, .site p.elsewhere a.elsewhere-icon:focus-visible::after { opacity: 1; }
+.site p.bio a.lab-icon { display: inline-flex; vertical-align: -3px; margin-left: 5px; color: #5a616a; text-decoration: none; transition: color .15s ease; }
+.site p.bio a.lab-icon:hover, .site p.bio a.lab-icon:focus-visible { color: #002147; text-decoration: none; }
 @media (max-width: 720px) {
-    body { padding: 0 20px; margin: 24px auto; }
-    table.talks, table.talks tbody { display: block; }
-    table.talks tr { display: contents; }
-    table.talks td { display: inline-block; width: 46%; padding-right: 3%; }
-}
-
-/* Ariella's ASCII butterfly, faint */
-body { position: relative; }
-pre.deco {
-    margin: 0;
-    font-family: "Courier New", Courier, monospace;
-    line-height: 1.1;
-    color: #8f9aa3;
-    opacity: 0.4;
-    pointer-events: none;
-    user-select: none;
-}
-pre.d-foot {
-    font-size: 7px;
-    width: max-content;
-    margin: 6px auto 28px;
+  .site { padding: 0 20px; margin: 24px auto; }
+  .site table.talks, .site table.talks tbody { display: block; }
+  .site table.talks tr { display: contents; }
+  .site table.talks td { display: inline-block; width: 46%; padding-right: 3%; }
 }
 @media (max-width: 640px) {
-    pre.d-foot { font-size: 5px; }
+  .site td.photo img { width: 100px; }
+  .site table.map, .site table.map tbody, .site table.map tr, .site table.map td { display: block; }
+  .site td.map-cell { padding: 0 0 14px; }
+  .site .map-link { width: 100%; }
+  .site .d-foot { font-size: 4px; }
 }
