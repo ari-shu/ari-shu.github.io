@@ -71,8 +71,6 @@ button { font: inherit; color: inherit; background-color: transparent; }
 .site p.elsewhere { display: flex; align-items: center; gap: 15px; margin: 0 0 14px; }
 .site p.elsewhere a.elsewhere-icon { position: relative; display: inline-flex; color: #5a616a; text-decoration: none; transition: color .15s ease; }
 .site p.elsewhere a.elsewhere-icon:hover, .site p.elsewhere a.elsewhere-icon:focus-visible { color: #002147; text-decoration: none; }
-.site p.elsewhere a.elsewhere-icon::after { content: attr(data-label); position: absolute; top: calc(100% + 4px); left: 50%; transform: translateX(-50%); font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 10.5px; letter-spacing: .04em; color: #6c727a; opacity: 0; pointer-events: none; transition: opacity .15s ease; white-space: nowrap; }
-.site p.elsewhere a.elsewhere-icon:hover::after, .site p.elsewhere a.elsewhere-icon:focus-visible::after { opacity: 1; }
 .site p.bio a.lab-icon { display: inline-flex; vertical-align: -3px; margin-left: 5px; color: #5a616a; text-decoration: none; transition: color .15s ease; }
 .site p.bio a.lab-icon:hover, .site p.bio a.lab-icon:focus-visible { color: #002147; text-decoration: none; }
 @media (max-width: 720px) {
@@ -92,3 +90,19 @@ button { font: inherit; color: inherit; background-color: transparent; }
 /* Little object icons beside the library, records, and chess links. */
 .site a.curio img { display: inline-block; height: 24px; width: auto; vertical-align: -6px; margin-left: 4px; transition: transform .15s ease; }
 .site a.curio:hover img { transform: translateY(-2px) rotate(-4deg); }
+
+/* Paper figures: small framed thumbnails beside each research entry, full size on click. */
+.site ul.pubs li::after { content: ""; display: table; clear: both; }
+.site ul.pubs a.fig { float: right; margin: 4px 0 10px 18px; display: block; width: 150px; height: 100px; border: 1px solid #c5bdb0; padding: 2px; background: #fff; transition: border-color .15s ease, transform .15s ease; }
+.site ul.pubs a.fig img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.site ul.pubs a.fig:hover { border-color: #002147; transform: translateY(-1px); }
+.lightbox { position: fixed; inset: 0; z-index: 50; background: rgba(23,25,28,.78); display: flex; align-items: center; justify-content: center; padding: 4vh 4vw; cursor: zoom-out; }
+.lightbox[hidden] { display: none !important; }
+.lightbox img { max-width: 100%; max-height: 100%; width: auto; height: auto; background: #fff; padding: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+@media (max-width: 640px) {
+  .site ul.pubs a.fig { float: none; margin: 8px 0 4px; width: 100%; max-width: 300px; height: 150px; }
+}
+
+/* Spell out the CV link beside its icon. */
+.site p.elsewhere a.elsewhere-icon { align-items: center; }
+.site p.elsewhere .icon-text { margin-left: 4px; font-family: "IBM Plex Mono", "Courier New", monospace; font-size: 12.5px; line-height: 1; }
